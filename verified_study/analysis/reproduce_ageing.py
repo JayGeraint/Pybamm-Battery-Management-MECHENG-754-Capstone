@@ -82,6 +82,7 @@ for sh in pd.ExcelFile(book/"Fig.3.xlsx").sheet_names:
     assert list(a)==list(b) and a.shape==b.shape
     x,y=a.to_numpy(float),b.to_numpy(float)
     assert np.array_equal(np.isnan(x),np.isnan(y))
+    np.testing.assert_array_equal(x,y)
     checks.append(dict(sheet=sh,finite_values=int(np.isfinite(x).sum()),max_abs_delta=float(np.nanmax(abs(x-y)))))
 pd.DataFrame(checks).to_csv(out/"figure3_verification.csv",index=False)
 # Journal Table 2 rows, in model order and ascending temperature.
@@ -114,10 +115,18 @@ class NumericArchive(pickle.Unpickler):
             return getattr(multiarray,name)
         raise ValueError(f"Unexpected archive type {module}.{name}")
 data3,gr3=measured(src/"kirk3")
+author3,_=measured(src/"kirk3",True)
 held=[]
+sensitivity=[]
+chart,ax=plt.subplots(figsize=(3.6,2.35),layout="constrained")
 for i,t in enumerate([10,25,40]):
     pack=env["Get_Cell_Mean_1T_1Exp"](data3,gr3[str(t)])
     es=np.asarray(pack[2]); x=np.asarray(pack[0])
+    author_pack=env["Get_Cell_Mean_1T_1Exp"](author3,gr3[str(t)])
+    ax_t=np.asarray(author_pack[0])
+    empirical=np.asarray(author_pack[2])
+    if t==10:
+        ax.plot(ax_t,empirical,color="black",marker="o",ms=3,lw=1,label="Three-cell mean")
     sh=f"fig({chr(97+i)})"
     tab=pd.read_excel(book/"Fig.6.xlsx",sheet_name=sh)
     for j,name in enumerate(case_names):
@@ -135,7 +144,8 @@ for i,t in enumerate([10,25,40]):
                 check=json.loads((out/"forward_rpt.json").read_text())
                 check.update(archived)
                 check["absolute_capacity_difference_Ah"]=abs(check["capacity_Ah"]-archived["archived_capacity_Ah"])
-                check["absolute_resistance_difference_mOhm"]=abs(check["resistance_mOhm"]-archived["archived_resistance_mOhm"])
+                if "resistance_mOhm" in check:
+                    check["absolute_resistance_difference_mOhm"]=abs(check["resistance_mOhm"]-archived["archived_resistance_mOhm"])
                 (out/"forward_comparison.json").write_text(json.dumps(check,indent=2),encoding="utf8")
         pair=np.column_stack((validation["Throughput capacity [kA.h]"],validation["CDend SOH [%]"]))
         archive_fig_pair=tab.iloc[:,6+2*j:8+2*j].dropna().to_numpy(float)
@@ -144,6 +154,21 @@ for i,t in enumerate([10,25,40]):
         valid=(x>=pair[0,0]) & (x<=pair[-1,0])
         pred=np.interp(x[valid],pair[:,0],pair[:,1])
         delta=pred-es[valid]
+        same_axis=(ax_t>=pair[0,0]) & (ax_t<=pair[-1,0])
+        axis_residual=np.interp(ax_t[same_axis],pair[:,0],pair[:,1])-empirical[same_axis]
+        sensitivity.append(dict(model=name,temperature_C=t,shared_RPT_count=int(same_axis.sum()),total_RPT_count=len(ax_t),author_coordinate_RMSE_pp=float(np.sqrt(np.mean(axis_residual**2))),primary_coordinate_RMSE_pp=float(np.sqrt(np.mean(delta**2)))))
+        if t==10 and j in (0,2):
+            ax.plot(pair[:,0],pair[:,1],color=["#8f4a29","","#176a85"][j],ls=["--","","-"][j],lw=1.4,label=["SEI only","","Five coupled"][j])
         held.append(dict(model=name,temperature_C=t,cell_ids=" ".join(gr3[str(t)]),source_Fig6_matches_saved_model=bool(figure_matches),shared_RPT_points=int(valid.sum()),total_measured_RPT_points=len(x),last_common_kAh=x[valid][-1],measured_SOH_at_last_common_pct=es[valid][-1],SOH_RMSE_percentage_points=float(np.sqrt(np.mean(delta**2))),SOH_bias_percentage_points=float(delta.mean())))
 pd.DataFrame(held).to_csv(out/"experiment3_validation.csv",index=False)
+pd.DataFrame(sensitivity).to_csv(out/"experiment3_throughput_sensitivity.csv",index=False)
+ax.set(xlabel="Throughput on author coordinate (kAh)",ylabel="Capacity retention (%)")
+ax.grid(axis="y",lw=.35,color="#bcbcbc")
+ax.tick_params(labelsize=8)
+ax.xaxis.label.set_fontsize(8)
+ax.yaxis.label.set_fontsize(8)
+ax.legend(fontsize=7,frameon=False)
+chart.savefig(out/"experiment3_cold.png",dpi=340)
+chart.savefig(out/"experiment3_cold.pdf")
+plt.close(chart)
 print(pd.DataFrame(checks).to_string(index=False),pd.DataFrame(rows).round(3).to_string(index=False),pd.DataFrame(held).round(3).to_string(index=False),sep="\n")

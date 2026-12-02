@@ -1,0 +1,15 @@
+{
+  "fork_revision": "dd80d4f792c2ab00b9acf9e4f6ee6d8f2a0331b8",
+  "scope": "Beginning-of-life protocol through first C/10 discharge",
+  "case": 8,
+  "experiment": 3,
+  "temperature_C": 25,
+  "completed_protocol_blocks": 1,
+  "capacity_Ah": 4.865530497518853,
+  "step_count": 5,
+  "end_time_h": 11.250160351555252,
+  "voltage_at_cutoff_V": 2.500009999999997,
+  "archived_capacity_Ah": 4.865530497518862,
+  "archived_resistance_mOhm": 26.459239661286027,
+  "absolute_capacity_difference_Ah": 8.881784197001252e-15
+}

@@ -1,0 +1,1 @@
+Source: https://github.com/neuromechanist/research-skills/tree/1bbc8382711216a39cee05e6e096acbf6b1b6d65/plugins/manuscript/skills/manuscript-writing . Distributed under the included BSD 3-Clause License.

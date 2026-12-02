@@ -1,4 +1,9 @@
 {
+  ".agents/skills/manuscript-writing/LICENSE": "52c155c8e749654e7c7a67663eabe12eec8b7ccacb09a9bc60e927e31c3ba7b6",
+  ".agents/skills/manuscript-writing/SKILL.md": "316a6bf9243e5decd3f9617f513c0c6a516b6d14e4c094d188646c12d5b6e8e6",
+  ".agents/skills/manuscript-writing/UPSTREAM.md": "598b78b4190c8baab8b07947d7c8b0f4004bad4e4354c72901faa9060e735091",
+  ".agents/skills/manuscript-writing/references/revision-response.md": "5fd72fd9ea728ae95f36e5b5b1cd3899c2f42aef829e6da40634f88997b19409",
+  ".agents/skills/manuscript-writing/references/section-templates.md": "c9c5224302a2d85e07c6ad97283cf3c82776bf890b32b0a455acf24e7472379b",
   ".gitattributes": "ef78554999210b509d0bfe42950fa40259e94536ed09fd464c67aae474333bff",
   ".gitignore": "09ed8dc927291da09345cb22658dec6067c7c058ca6e2fd2658e3bb4c1b88932",
   "LANGUAGE_AUDIT.json": "9a82caaa6e9aafc45237226d42f5555f583829b454816925f54cc974309ecb7e",
@@ -26,7 +31,7 @@
   "docs/REPOSITORY_PREPARATION.md": "f341322c258a34a32daff0ddf690dc6d6a3a5c59d15c1c7d4d0a7cbdd6e1d508",
   "docs/RESULTS_SUMMARY_EN.md": "9b8e0463ad19f8d415c6f0f0396f46dedd0fd700a1bbbe69e3846c9957b23654",
   "docs/SOURCES.md": "4820dc33e278aaa41d64a5c1657fae1d002c4ea2d01b2c682e74bab880cf372d",
-  "docs/TEAM_TASKS_EN.md": "deadb9ae43fba3904a988e28b8d83bb1c69587f2e589754a1d67cbe8fd7ac6f5",
+  "docs/TEAM_TASKS_EN.md": "8d793c34b7a8bea4ca860d92782ff6527236aefb98826ed76d455572e0e7a6d0",
   "docs/history/LANGUAGE_AUDIT_20261117.json": "ae8cd9ef991521a15b412f27e4984aaaab4468ce33083fe1ed6beebc011fd8f5",
   "docs/history/plot_validation_at_model_run.py.txt": "ab352406b9b0a0b7c152b825e566f5f0e5136e09fbdd395fdcef50545dc8369c",
   "docs/history/verification_20261117.json": "495febccd47d30d8d4872a514d591fd49899dc2c75907204c18640e29985c9ed",

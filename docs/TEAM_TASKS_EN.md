@@ -10,7 +10,7 @@ This plan assigns you the modelling and integration lead, with two independent w
 | Owner | Approximate share | Independent scope | Deliverables |
 |---|---:|---|---|
 | You | 45% | Modelling, numerical verification, charging sweep, shared parameters and integration | Frozen code and configuration, 36-case outcome set, main methods section and final report |
-| Teammate A | 30% | Experimental-data audit, measured-response comparisons and error analysis | Data dictionary, cleaning audit, validation figures and validation section |
+| Yuhui Wu | 30% | Experimental-data audit, measured-response comparisons and error analysis | Data dictionary, cleaning audit, validation figures and validation section |
 | Teammate B | 25% | Literature synthesis, model assumptions and analysis of exported results | Evidence matrix, model-comparison table, accuracy/cost maps, introduction and discussion drafts |
 
 Assign the A/B labels to the two teammates as convenient. Both can start from the supplied experimental data, cleaning scripts and simulation outputs without waiting for new model development.

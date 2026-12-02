@@ -31,6 +31,7 @@ The original production sweep completed **33 of 36 cases**. SPMe at 3C failed at
 | `study_contract.py` | Shared parameters, SOC basis, trace reader and accuracy rules |
 | `select_model.py` | Model-fidelity lookup at verified grid points only |
 | `run_degradation_demo.py` | One illustrative charge with SEI and partially reversible plating |
+| `run_cycling_demo.py`, `plot_cycling.py` | Short OKane2022 coupled-degradation cycling demo with carried state, RPTs and continuity checks ([CYCLING_DEMO_EN.md](docs/CYCLING_DEMO_EN.md)); not a life prediction |
 | `verify_release.py`, `test_contracts.py` | Release evidence audit and interpretation regression checks |
 | `plot_results.py` | Figures from exported charging results |
 | `prepare_data.py` | Source checksum validation, data cleaning and step inventory |
@@ -45,6 +46,7 @@ The original production sweep completed **33 of 36 cases**. SPMe at 3C failed at
 | `data/processed/` | Normalized current signs, quality audit and step inventory |
 | `results/sweep/` | Production simulation results, configuration and environment |
 | `results/release_20261124/` | Current charging, numerical, measured-data and demo results |
+| `results/cycling_demo_20261202/` | PyBaMM example reproduction, 50-cycle 3C cycling demo and its mesh/tolerance check |
 | `results/convergence_refined/` | Accepted production-grid numerical checks |
 | `results/validation_1C/` | Three-cell measured 1C discharge comparison |
 | `results/baseline/`, `results/convergence/` | Earlier coarser deployment checks, retained as audit history |

@@ -1,0 +1,44 @@
+{
+  "label": "short_fast_charge_cycling_demo",
+  "protocol": "fast_charge",
+  "parameter_set": "OKane2022",
+  "options": {
+    "SEI": "solvent-diffusion limited",
+    "SEI porosity change": "true",
+    "lithium plating": "partially reversible",
+    "lithium plating porosity change": "true",
+    "particle mechanics": ["swelling and cracking", "swelling only"],
+    "SEI on cracks": "true",
+    "loss of active material": "stress-driven",
+    "calculate discharge energy": "true",
+    "thermal": "lumped"
+  },
+  "ambient_temperature_c": 25,
+  "heat_transfer_w_m2_k": 10,
+  "mesh": {"x_n": 10, "x_s": 10, "x_p": 10, "r_n": 30, "r_p": 30},
+  "rtol": 1e-6,
+  "atol": 1e-8,
+  "ageing_cycles": 50,
+  "rpt_every": 10,
+  "charge_c_rate": 3,
+  "discharge_c_rate": 1,
+  "upper_voltage_v": 4.2,
+  "lower_voltage_v": 2.5,
+  "cv_cutoff_c_rate": 0.05,
+  "rest_minutes": 20,
+  "eol_retention": 0.8,
+  "numerical_check": {
+    "ageing_cycles": 10,
+    "rpt_every": 10,
+    "variants": {
+      "refined_mesh": {"mesh": {"x_n": 20, "x_s": 20, "x_p": 20, "r_n": 60, "r_p": 60}},
+      "tight_tolerance": {"rtol": 1e-8, "atol": 1e-10}
+    },
+    "acceptance": {
+      "rpt_capacity_rel": 0.005,
+      "rpt_resistance_rel": 0.02,
+      "lli_increment_rel": 0.1,
+      "ageing_discharge_capacity_rel": 0.005
+    }
+  }
+}

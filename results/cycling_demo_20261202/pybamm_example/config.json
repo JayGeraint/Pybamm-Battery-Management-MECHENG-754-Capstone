@@ -1,0 +1,34 @@
+{
+  "label": "pybamm_coupled_degradation_example_reproduction",
+  "protocol": "pybamm_example",
+  "source": "https://docs.pybamm.org/en/v25.4.1/source/examples/notebooks/models/coupled-degradation.html",
+  "parameter_set": "OKane2022",
+  "options": {
+    "SEI": "solvent-diffusion limited",
+    "SEI porosity change": "true",
+    "lithium plating": "partially reversible",
+    "lithium plating porosity change": "true",
+    "particle mechanics": [
+      "swelling and cracking",
+      "swelling only"
+    ],
+    "SEI on cracks": "true",
+    "loss of active material": "stress-driven",
+    "calculate discharge energy": "true"
+  },
+  "ambient_temperature_c": null,
+  "heat_transfer_w_m2_k": null,
+  "mesh": {
+    "x_n": 5,
+    "x_s": 5,
+    "x_p": 5,
+    "r_n": 30,
+    "r_p": 30
+  },
+  "rtol": null,
+  "atol": null,
+  "ageing_cycles": 10,
+  "eol_retention": 0.8,
+  "config_file": "configs/cycling_pybamm_example.json",
+  "mode": "demo"
+}

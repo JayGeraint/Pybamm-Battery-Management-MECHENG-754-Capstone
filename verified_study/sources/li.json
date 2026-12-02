@@ -1,0 +1,56 @@
+[
+  {
+    "member": "SimSave/Li2024_Results/Save_LongRun/Full_Exp23_Paper_11_fine/Full_Exp23_Paper_11_fine_Case_13_15/Mats/13-StructData.json",
+    "filename": "Full_Exp23_Paper_11_fine_13-StructData.json",
+    "crc32": "6c95dbdb",
+    "sha256": "fb395ee8a326f7d9e41c2e169a199c02b3ad2dac284304aeba5e84fc7ae2128b"
+  },
+  {
+    "member": "SimSave/Li2024_Results/Save_LongRun/Full_Exp23_Paper_11_fine/Full_Exp23_Paper_11_fine_Case_22_24/Mats/22-StructData.json",
+    "filename": "Full_Exp23_Paper_11_fine_22-StructData.json",
+    "crc32": "67800b0b",
+    "sha256": "fd89d24df644a3e00d027ca844fd762dd0b608e770565f9ee406c1f1614dbd12"
+  },
+  {
+    "member": "SimSave/Li2024_Results/Save_LongRun/Full_Exp23_Paper_11_fine/Full_Exp23_Paper_11_fine_Case_4_6/Mats/4-StructData.json",
+    "filename": "Full_Exp23_Paper_11_fine_4-StructData.json",
+    "crc32": "f84250c2",
+    "sha256": "cf3d952166898579bfb6eb7e59a9d9eb25e77a17e1d5a01ca63ce28613788f8f"
+  },
+  {
+    "member": "SimSave/Li2024_Results/Save_LongRun/SEI_Dry_Exp23_Paper_11_fine/SEI_Dry_Exp23_Paper_11_fine_Case_16_18/Mats/18-StructData.json",
+    "filename": "SEI_Dry_Exp23_Paper_11_fine_18-StructData.json",
+    "crc32": "63fed388",
+    "sha256": "8ebee52bb3a3a07f97e3e43fd8023daf450e5b79e19f95376b1f894e936a85c8"
+  },
+  {
+    "member": "SimSave/Li2024_Results/Save_LongRun/SEI_Dry_Exp23_Paper_11_fine/SEI_Dry_Exp23_Paper_11_fine_Case_25_27/Mats/27-StructData.json",
+    "filename": "SEI_Dry_Exp23_Paper_11_fine_27-StructData.json",
+    "crc32": "9f162ba1",
+    "sha256": "0e446d9e00f7f16314167771f8db5de7f0f10b33dfc16c4f23856064e4027524"
+  },
+  {
+    "member": "SimSave/Li2024_Results/Save_LongRun/SEI_Dry_Exp23_Paper_11_fine/SEI_Dry_Exp23_Paper_11_fine_Case_7_9/Mats/9-StructData.json",
+    "filename": "SEI_Dry_Exp23_Paper_11_fine_9-StructData.json",
+    "crc32": "6c1ca98c",
+    "sha256": "ad5eeaecaa0802d176e6d507f9d9596509d3e15f20f0f70ea95012e34d45b0e0"
+  },
+  {
+    "member": "SimSave/Li2024_Results/Save_LongRun/SEI_Exp23_Paper_11_fine/SEI_Exp23_Paper_11_fine_Case_16_18/Mats/18-StructData.json",
+    "filename": "SEI_Exp23_Paper_11_fine_18-StructData.json",
+    "crc32": "0e258a69",
+    "sha256": "b2b91219f27ad1dadf23686efba915d35d6167bbcf917bd4e3334ecc307ed682"
+  },
+  {
+    "member": "SimSave/Li2024_Results/Save_LongRun/SEI_Exp23_Paper_11_fine/SEI_Exp23_Paper_11_fine_Case_25_27/Mats/27-StructData.json",
+    "filename": "SEI_Exp23_Paper_11_fine_27-StructData.json",
+    "crc32": "486ba723",
+    "sha256": "6b63fb62b86dc1906b6e9f8901a1b883d9f81f9ddfaaab530cbf573f3ed7ca1a"
+  },
+  {
+    "member": "SimSave/Li2024_Results/Save_LongRun/SEI_Exp23_Paper_11_fine/SEI_Exp23_Paper_11_fine_Case_7_9/Mats/9-StructData.json",
+    "filename": "SEI_Exp23_Paper_11_fine_9-StructData.json",
+    "crc32": "fccab71c",
+    "sha256": "c563bf4ae21c982ad480f1c6b84b09cc07cb3d5ec149489fa663e3fc8f3cc9a3"
+  }
+]

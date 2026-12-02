@@ -1,0 +1,56 @@
+[
+  {
+    "member": "SimSave/Li2024_Results/Save_LongRun/Full_Exp1235_NC/Results/Full_Exp1235_NC_Case_7_7/Mats/7_Re_0-midc_merge.pkl",
+    "filename": "Full_Exp1235_NC_Case_7_7_7_Re_0-midc_merge.pkl",
+    "crc32": "751bd1bd",
+    "sha256": "6b0fd919ef647ba1029a897d070971dd6c55771f83ebd529fc349824ff324be7"
+  },
+  {
+    "member": "SimSave/Li2024_Results/Save_LongRun/Full_Exp1235_NC/Results/Full_Exp1235_NC_Case_8_8/Mats/8_Re_0-midc_merge.pkl",
+    "filename": "Full_Exp1235_NC_Case_8_8_8_Re_0-midc_merge.pkl",
+    "crc32": "6d5cba8a",
+    "sha256": "86f7ddc6d6629f071d0f09def43b76e1ba8d1b402b9d38daf8a229220c21299c"
+  },
+  {
+    "member": "SimSave/Li2024_Results/Save_LongRun/Full_Exp1235_NC/Results/Full_Exp1235_NC_Case_9_9/Mats/9_Re_0-midc_merge.pkl",
+    "filename": "Full_Exp1235_NC_Case_9_9_9_Re_0-midc_merge.pkl",
+    "crc32": "cab28871",
+    "sha256": "d9b6d721355a27428d6c624ba290508f8be2afb918c0db6020e0447e70f8ad37"
+  },
+  {
+    "member": "SimSave/Li2024_Results/Save_LongRun/SEI_Dry_Exp1235_NC/Results/SEI_Dry_Exp1235_NC_Case_7_7/Mats/7_Re_0-midc_merge.pkl",
+    "filename": "SEI_Dry_Exp1235_NC_Case_7_7_7_Re_0-midc_merge.pkl",
+    "crc32": "dad1a261",
+    "sha256": "729001b89ecb5f8f17623728f378cf96288f24f94ab6304cdbc6d53f3febce21"
+  },
+  {
+    "member": "SimSave/Li2024_Results/Save_LongRun/SEI_Dry_Exp1235_NC/Results/SEI_Dry_Exp1235_NC_Case_8_8/Mats/8_Re_0-midc_merge.pkl",
+    "filename": "SEI_Dry_Exp1235_NC_Case_8_8_8_Re_0-midc_merge.pkl",
+    "crc32": "ec43db7e",
+    "sha256": "3aa3d696f0adb6ee8e6d702bf9a4ed164f9ab0d10a325c8544ccc3f4b5e7f2fc"
+  },
+  {
+    "member": "SimSave/Li2024_Results/Save_LongRun/SEI_Dry_Exp1235_NC/Results/SEI_Dry_Exp1235_NC_Case_9_9/Mats/9_Re_0-midc_merge.pkl",
+    "filename": "SEI_Dry_Exp1235_NC_Case_9_9_9_Re_0-midc_merge.pkl",
+    "crc32": "11f830a0",
+    "sha256": "6d7efbce78af863b94162af4d7f29bd6c693e8aa85d52b38863eafff83a6d127"
+  },
+  {
+    "member": "SimSave/Li2024_Results/Save_LongRun/SEI_Exp1235_NC/Results/SEI_Exp1235_NC_Case_7_7/Mats/7_Re_0-midc_merge.pkl",
+    "filename": "SEI_Exp1235_NC_Case_7_7_7_Re_0-midc_merge.pkl",
+    "crc32": "fd038302",
+    "sha256": "0d05d33d960c668ef80e28192baf29967fb77e9d514907f5236253abc43a3780"
+  },
+  {
+    "member": "SimSave/Li2024_Results/Save_LongRun/SEI_Exp1235_NC/Results/SEI_Exp1235_NC_Case_8_8/Mats/8_Re_0-midc_merge.pkl",
+    "filename": "SEI_Exp1235_NC_Case_8_8_8_Re_0-midc_merge.pkl",
+    "crc32": "069d9fb0",
+    "sha256": "8b41c31a1337de48f12648c09120b330c4cfb2f19d1792193fa7567abfa74403"
+  },
+  {
+    "member": "SimSave/Li2024_Results/Save_LongRun/SEI_Exp1235_NC/Results/SEI_Exp1235_NC_Case_9_9/Mats/9_Re_0-midc_merge.pkl",
+    "filename": "SEI_Exp1235_NC_Case_9_9_9_Re_0-midc_merge.pkl",
+    "crc32": "1a260443",
+    "sha256": "d1ed8a966454f127cade83f524be510607343ad865481b97de6b2d8963bb506b"
+  }
+]

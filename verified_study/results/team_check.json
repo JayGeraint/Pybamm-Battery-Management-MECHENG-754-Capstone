@@ -1,0 +1,14 @@
+{
+  "discharge_cases": 36,
+  "published_voltage_means_reproduced": 12,
+  "capacity_retention": 0.9947229466258212,
+  "peak_model_temperature_C": 71.28180892377134,
+  "continuity_checks_passed": 7,
+  "max_across_RPTs_absolute_difference_from_Joe": {
+    "discharge_capacity_ah": 5.440253225685865e-08,
+    "resistance_10s_mohm": 1.2858006215310525e-06,
+    "end_lli_pct": 4.229749918926995e-07,
+    "capacity_retention": 1.0010215212297169e-08
+  },
+  "final_lli_pct": 0.4567636670934121
+}

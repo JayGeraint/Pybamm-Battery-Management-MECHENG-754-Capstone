@@ -1,0 +1,56 @@
+[
+  {
+    "member": "Expt 3 - Cathode Degradation and Li-Plating/Summary Data/Performance Summary/Expt 3 - cell A (10degC) - Processed Data.csv",
+    "filename": "Expt 3 - cell A (10degC) - Processed Data.csv",
+    "crc32": "bd54c70f",
+    "sha256": "0275991a5d3617109944b0398c9e4027903724057ac578b434423a57cdf4cb0b"
+  },
+  {
+    "member": "Expt 3 - Cathode Degradation and Li-Plating/Summary Data/Performance Summary/Expt 3 - cell B (10degC) - Processed Data.csv",
+    "filename": "Expt 3 - cell B (10degC) - Processed Data.csv",
+    "crc32": "7184ce5f",
+    "sha256": "4fdd1f738078f46baffd9f05a6fe9658ee5437b74a302fa58967770a2be9f83a"
+  },
+  {
+    "member": "Expt 3 - Cathode Degradation and Li-Plating/Summary Data/Performance Summary/Expt 3 - cell C (10degC) - Processed Data.csv",
+    "filename": "Expt 3 - cell C (10degC) - Processed Data.csv",
+    "crc32": "0070c61b",
+    "sha256": "7aaaac0f5d628bd098cf41eb2db4c019bb28a7e50c742be73a2ac185dc6d1516"
+  },
+  {
+    "member": "Expt 3 - Cathode Degradation and Li-Plating/Summary Data/Performance Summary/Expt 3 - cell D (25degC) - Processed Data.csv",
+    "filename": "Expt 3 - cell D (25degC) - Processed Data.csv",
+    "crc32": "c43c6a66",
+    "sha256": "fcc888adcd66b975275d781fc18f25bdf57108f05c65705eb6221d1fbb0807b3"
+  },
+  {
+    "member": "Expt 3 - Cathode Degradation and Li-Plating/Summary Data/Performance Summary/Expt 3 - cell E (25degC) - Processed Data.csv",
+    "filename": "Expt 3 - cell E (25degC) - Processed Data.csv",
+    "crc32": "20a3e911",
+    "sha256": "97da7271b83459b7a97a42b457cff6edd18587b5f9f0143b1a00149b019aba82"
+  },
+  {
+    "member": "Expt 3 - Cathode Degradation and Li-Plating/Summary Data/Performance Summary/Expt 3 - cell F (25degC) - Processed Data.csv",
+    "filename": "Expt 3 - cell F (25degC) - Processed Data.csv",
+    "crc32": "88f8f7a9",
+    "sha256": "29b81032587efca0f3dc9ce5932876edba18e6312afe7e8e74ead5d597d9fa44"
+  },
+  {
+    "member": "Expt 3 - Cathode Degradation and Li-Plating/Summary Data/Performance Summary/Expt 3 - cell G (40degC) - Processed Data.csv",
+    "filename": "Expt 3 - cell G (40degC) - Processed Data.csv",
+    "crc32": "67009b8a",
+    "sha256": "a2a4d5b29b9ab34e8c8659cc14d6e3d3625419c739fcc72713b1ffcd18b8053e"
+  },
+  {
+    "member": "Expt 3 - Cathode Degradation and Li-Plating/Summary Data/Performance Summary/Expt 3 - cell H (40degC) - Processed Data.csv",
+    "filename": "Expt 3 - cell H (40degC) - Processed Data.csv",
+    "crc32": "3cd2e3a8",
+    "sha256": "e9963757918280b2b79c6b2dc763082e84ea0f6a1871862df0bbb5f5607aadb6"
+  },
+  {
+    "member": "Expt 3 - Cathode Degradation and Li-Plating/Summary Data/Performance Summary/Expt 3 - cell I (40degC) - Processed Data.csv",
+    "filename": "Expt 3 - cell I (40degC) - Processed Data.csv",
+    "crc32": "3dd2ad4d",
+    "sha256": "a08dc1bc947f4d3043fd0adf0d1403959ce190c54b7b4234d03015cac43201d8"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "execution_status": "completed",
+  "scope": "Short cycling demonstration of carried ageing state with the uncalibrated OKane2022 parameter set. Not a life prediction, not fitted to measured ageing data and not validated against any cell in this repository.",
+  "reference": "relative difference taken against the variant (finer mesh or tighter tolerance)",
+  "ageing_cycles": 10,
+  "rpt_every": 10,
+  "wall_s": {
+    "base": 62.19265747600002,
+    "refined_mesh": 328.052548754,
+    "tight_tolerance": 363.86613727099996
+  },
+  "continuity_checks_passed": {
+    "base": true,
+    "refined_mesh": true,
+    "tight_tolerance": true
+  },
+  "all_passed": true
+}

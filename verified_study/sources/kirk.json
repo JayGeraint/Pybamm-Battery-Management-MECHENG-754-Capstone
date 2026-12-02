@@ -1,0 +1,38 @@
+[
+  {
+    "member": "Expt 2,2 - C-based Degradation 2/Summary Data/Performance Summary/Expt 2,2 - cell A (10degC) - Processed Data.csv",
+    "filename": "Expt 2,2 - cell A (10degC) - Processed Data.csv",
+    "crc32": "08ebbe6c",
+    "sha256": "7094484a53c2dd92175c3134f1f5a4bd042e23c4b5d07d8e9ba894230dbfa93e"
+  },
+  {
+    "member": "Expt 2,2 - C-based Degradation 2/Summary Data/Performance Summary/Expt 2,2 - cell B (10degC) - Processed Data.csv",
+    "filename": "Expt 2,2 - cell B (10degC) - Processed Data.csv",
+    "crc32": "2a89fafc",
+    "sha256": "cdc090624559c8debdb8d36b8afba13a555ec85e0b757860e03ecd7a9c88136e"
+  },
+  {
+    "member": "Expt 2,2 - C-based Degradation 2/Summary Data/Performance Summary/Expt 2,2 - cell C (25degC) - Processed Data.csv",
+    "filename": "Expt 2,2 - cell C (25degC) - Processed Data.csv",
+    "crc32": "2de7e0d4",
+    "sha256": "251596f39650a19470c94dc5859e9d0151255161a9a0355163d11506a26e9945"
+  },
+  {
+    "member": "Expt 2,2 - C-based Degradation 2/Summary Data/Performance Summary/Expt 2,2 - cell D (25degC) - Processed Data.csv",
+    "filename": "Expt 2,2 - cell D (25degC) - Processed Data.csv",
+    "crc32": "6d628000",
+    "sha256": "e1d4fe1d45d976c0b1831fdb5a4c8835dd8db549418768f45fe75c2b877b926e"
+  },
+  {
+    "member": "Expt 2,2 - C-based Degradation 2/Summary Data/Performance Summary/Expt 2,2 - cell E (40degC) - Processed Data.csv",
+    "filename": "Expt 2,2 - cell E (40degC) - Processed Data.csv",
+    "crc32": "f4fe3b3d",
+    "sha256": "f61f9973105a9442815789388d63197fed7b3680c6af7dceaf51c2dceaacd39b"
+  },
+  {
+    "member": "Expt 2,2 - C-based Degradation 2/Summary Data/Performance Summary/Expt 2,2 - cell F (40degC) - Processed Data.csv",
+    "filename": "Expt 2,2 - cell F (40degC) - Processed Data.csv",
+    "crc32": "dd95552a",
+    "sha256": "af4ac235ecff6dd4bfb07a90c42337e93e89425b66098f464b3edd7e06187e8b"
+  }
+]

@@ -1,0 +1,75 @@
+{
+  "execution_status": "completed",
+  "label": "short_fast_charge_cycling_demo",
+  "scope": "Short cycling demonstration of carried ageing state with the uncalibrated OKane2022 parameter set. Not a life prediction, not fitted to measured ageing data and not validated against any cell in this repository.",
+  "plating_interpretation": "The plating capacity variable includes reversibly plated lithium; it is not measured irreversible capacity loss.",
+  "wall_s": 637.5863399999216,
+  "integrator_s": 606.9319642018527,
+  "ageing_cycles_completed": 50,
+  "rpt_count": 6,
+  "rpt0_capacity_ah": 5.067498678158758,
+  "final_rpt_capacity_ah": 5.040757217160534,
+  "final_capacity_retention": 0.9947229466258213,
+  "eol_threshold_retention": 0.8,
+  "eol_reached": false,
+  "eol_statement": "Capacity retention 0.9947 after 50 ageing cycles; EOL was not reached and no lifetime is extrapolated from this short run.",
+  "final_lli_pct": 0.4567636670934121,
+  "final_lam_ne_pct": 0.03513439833042753,
+  "final_lam_pe_pct": 0.016512361986286805,
+  "peak_temperature_c": 71.28180892377134,
+  "peak_temperature_note": "Reported model output under the configured cooling; not a passed operating constraint.",
+  "first_ageing_cycle_discharge_ah": 4.987001307944485,
+  "last_ageing_cycle_discharge_ah": 4.959661896921239,
+  "checks": {
+    "completed_as_planned": {
+      "passed": true,
+      "planned_cycles": 56,
+      "completed_cycles": 56,
+      "issues": []
+    },
+    "state_carried_across_cycles": {
+      "passed": true,
+      "max_relative_jump": 1.3599193684798967e-11,
+      "location": "cycle 43: Negative particle concentration [mol.m-3]",
+      "state_variables": 17,
+      "threshold": 1e-08
+    },
+    "irreversible_losses_monotone": {
+      "passed": true,
+      "minimum_cycle_to_cycle_change": {
+        "sei_total_ah": 0.00025856150555166046,
+        "lam_ne_pct": 0.00015357977889607355,
+        "lam_pe_pct": 0.00024700217264239654
+      }
+    },
+    "degradation_accumulates": {
+      "passed": true,
+      "lli_first_cycle_end_pct": 0.06448133239345566,
+      "lli_final_pct": 0.4567636670934121
+    },
+    "lithium_accounting_closed": {
+      "passed": true,
+      "max_gap_mol": 4.0491741903903034e-13,
+      "max_total_lost_mol": 0.002237664306984466,
+      "initial_total_lithium_mol": 0.2893338150924,
+      "threshold_mol": 2.893338150924e-07
+    },
+    "finite_and_physical": {
+      "passed": true,
+      "minimum_electrolyte_mol_m3": 3.447890637940076
+    },
+    "checkpoint_restart_reproduces_run": {
+      "passed": true,
+      "checkpoint": "state_after_cycle_044.npz",
+      "restarted_cycle_index": 45,
+      "relative_differences": {
+        "discharge_capacity_ah": 5.922998081487842e-08,
+        "end_lli_pct": 1.584838653326666e-06,
+        "end_sei_ah": 4.4313276829493e-11,
+        "end_plating_ah": 2.9706524786499697e-05,
+        "end_lam_ne_pct": 2.9997324245025777e-09
+      },
+      "threshold": 0.001
+    }
+  }
+}

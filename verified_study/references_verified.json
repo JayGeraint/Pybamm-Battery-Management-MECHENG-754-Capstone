@@ -1,0 +1,156 @@
+[
+  {
+    "doi": "10.1149/2.0341915jes",
+    "title": "An Asymptotic Derivation of a Single Particle Model with Electrolyte",
+    "year": 2019,
+    "authors": [
+      "Scott G. Marquis",
+      "Valentin Sulzer",
+      "Robert Timms",
+      "Colin P. Please",
+      "S. Jon Chapman"
+    ],
+    "journal": "Journal of The Electrochemical Society",
+    "volume": "166",
+    "pages": "A3693-A3706",
+    "url": "https://doi.org/10.1149/2.0341915jes",
+    "authority": "Crossref"
+  },
+  {
+    "doi": "10.1149/1945-7111/ab9050",
+    "title": "Development of Experimental Techniques for Parameterization of Multi-scale Lithium-ion Battery Models",
+    "year": 2020,
+    "authors": [
+      "Chang-Hui Chen",
+      "Ferran Brosa Planella",
+      "Kieran O’Regan",
+      "Dominika Gastol",
+      "W. Dhammika Widanage",
+      "Emma Kendrick"
+    ],
+    "journal": "Journal of The Electrochemical Society",
+    "volume": "167",
+    "pages": "080534",
+    "url": "https://doi.org/10.1149/1945-7111/ab9050",
+    "authority": "Crossref"
+  },
+  {
+    "doi": "10.5334/jors.309",
+    "title": "Python Battery Mathematical Modelling (PyBaMM)",
+    "year": 2021,
+    "authors": [
+      "Valentin Sulzer",
+      "Scott G. Marquis",
+      "Robert Timms",
+      "Martin Robinson",
+      "S. Jon Chapman"
+    ],
+    "journal": "Journal of Open Research Software",
+    "volume": "9",
+    "pages": "14",
+    "url": "https://doi.org/10.5334/jors.309",
+    "authority": "Crossref"
+  },
+  {
+    "doi": "10.5281/zenodo.4032561",
+    "title": "Experimental data for \"Development of Experimental Techniques for Parameterization of Multi-scale Lithium-ion Battery Models\"",
+    "year": 2020,
+    "authors": [
+      "Chen, Chang-Hui",
+      "Brosa Planella, Ferran",
+      "O'Regan, Kieran",
+      "Gastol, Dominika",
+      "Widanage, W. Dhammika",
+      "Kendrick, Emma"
+    ],
+    "url": "https://zenodo.org/record/4032561",
+    "authority": "DataCite"
+  },
+  {
+    "doi": "10.1039/d2cp00417h",
+    "title": "Lithium-ion battery degradation: how to model it",
+    "year": 2022,
+    "authors": [
+      "Simon E. J. O'Kane",
+      "Weilong Ai",
+      "Ganesh Madabattula",
+      "Diego Alonso-Alvarez",
+      "Robert Timms",
+      "Valentin Sulzer",
+      "Jacqueline Sophie Edge",
+      "Billy Wu",
+      "Gregory J. Offer",
+      "Monica Marinescu"
+    ],
+    "journal": "Physical Chemistry Chemical Physics",
+    "volume": "24",
+    "pages": "7909-7922",
+    "url": "https://doi.org/10.1039/d2cp00417h",
+    "authority": "Crossref"
+  },
+  {
+    "url": "https://docs.pybamm.org/en/v25.4.1/source/examples/notebooks/models/coupled-degradation.html",
+    "title": "Modelling coupled degradation mechanisms in PyBaMM",
+    "version": "25.4.1",
+    "authority": "PyBaMM documentation"
+  },
+  {
+    "doi": "10.1016/j.jpowsour.2024.234185",
+    "title": "Lithium-ion battery degradation: Comprehensive cycle ageing data and analysis for commercial 21700 cells",
+    "year": 2024,
+    "authors": [
+      "Niall Kirkaldy",
+      "Mohammad A. Samieian",
+      "Gregory J. Offer",
+      "Monica Marinescu",
+      "Yatish Patel"
+    ],
+    "journal": "Journal of Power Sources",
+    "volume": "603",
+    "pages": "234185",
+    "url": "https://doi.org/10.1016/j.jpowsour.2024.234185",
+    "authority": "Crossref"
+  },
+  {
+    "doi": "10.5281/zenodo.10637534",
+    "title": "Data from: \"Lithium-ion battery degradation: comprehensive cycle ageing data and analysis for commercial 21700 cells\"",
+    "year": 2024,
+    "authors": [
+      "Kirkaldy, Niall",
+      "Samieian, Mohammad Amin",
+      "Offer, Gregory",
+      "Marinescu, Monica",
+      "Patel, Yatish"
+    ],
+    "url": "https://zenodo.org/doi/10.5281/zenodo.10637534",
+    "authority": "DataCite"
+  },
+  {
+    "doi": "10.1038/s41467-025-57968-3",
+    "title": "The importance of degradation mode analysis in parameterising lifetime prediction models of lithium-ion battery degradation",
+    "year": 2025,
+    "authors": [
+      "Ruihe Li",
+      "Niall D. Kirkaldy",
+      "Fabian F. Oehler",
+      "Monica Marinescu",
+      "Gregory J. Offer",
+      "Simon E. J. O’Kane"
+    ],
+    "journal": "Nature Communications",
+    "volume": "16",
+    "pages": "2776",
+    "url": "https://doi.org/10.1038/s41467-025-57968-3",
+    "authority": "Crossref"
+  },
+  {
+    "doi": "10.5281/zenodo.14995785",
+    "title": "Code, input data, long simualtion results and saved figures for paper: The importance of degradation mode analysis in parameterizing lifetime prediction models of lithium-ion battery degradation",
+    "year": 2025,
+    "authors": [
+      "LI, RUIHE"
+    ],
+    "url": "https://zenodo.org/doi/10.5281/zenodo.14995785",
+    "authority": "DataCite"
+  }
+]
